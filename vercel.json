@@ -1,0 +1,84 @@
+{
+  "version": 2,
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/_vercel/insights/script.js", "destination": "https://va.vercel-scripts.com/v1/script.js" },
+    { "source": "/wifi", "destination": "/wifi-qr-code-generator" },
+    { "source": "/upi", "destination": "/upi-qr-code-generator" },
+    { "source": "/vcard", "destination": "/vcard-qr-code-generator" },
+    { "source": "/url", "destination": "/url-qr-code-generator" },
+    { "source": "/text", "destination": "/text-qr-code-generator" },
+    { "source": "/whatsapp", "destination": "/whatsapp-qr-code-generator" },
+    { "source": "/google-reviews", "destination": "/google-review-qr-code-generator" },
+    { "source": "/reviews", "destination": "/google-review-qr-code-generator" },
+    { "source": "/compare", "destination": "/static-vs-dynamic-qr-code" }
+  ],
+  "headers": [
+    {
+      "source": "/sitemap.xml",
+      "headers": [
+        {
+          "key": "Content-Type",
+          "value": "application/xml; charset=utf-8"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-XSS-Protection",
+          "value": "1; mode=block"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    },
+    {
+      "source": "/vendor/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(dist\\.css|styles\\.css|app\\.js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(manifest\\.json|robots\\.txt|sitemap\\.xml|.*\\.png|.*\\.svg)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=86400, stale-while-revalidate=604800"
+        }
+      ]
+    }
+  ]
+}

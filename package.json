@@ -1,0 +1,27 @@
+{
+  "name": "static-qr-generator",
+  "version": "1.0.0",
+  "description": "Free Forever Static QR Code Generator — Instant Browser Generation, No Expiration, High-Resolution PNG & Vector SVG Export",
+  "scripts": {
+    "start": "python -m http.server 3000"
+  },
+  "keywords": [
+    "static qr code generator",
+    "free qr code generator",
+    "permanent qr code",
+    "no expiration qr code",
+    "private qr code",
+    "wifi qr code",
+    "upi qr code",
+    "vcard qr code",
+    "vector svg qr code",
+    "high resolution qr code 2048px",
+    "no sign up qr code"
+  ],
+  "author": "StaticQR",
+  "license": "MIT",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

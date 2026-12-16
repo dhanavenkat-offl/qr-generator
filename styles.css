@@ -1,0 +1,142 @@
+/* Custom styles for StaticQR Generator */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --primary: #4f46e5;
+  --primary-hover: #4338ca;
+  --primary-light: #eef2ff;
+  --emerald: #10b981;
+  --slate-900: #0f172a;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #f8fafc;
+  color: #1e293b;
+}
+
+code, kbd, samp, pre, .font-mono {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Custom Slider Styling */
+input[type="range"] {
+  accent-color: #4f46e5;
+}
+
+/* Custom Color Picker wrapper styling */
+.color-picker-input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  border: none;
+  cursor: pointer;
+  background: transparent;
+  width: 36px;
+  height: 36px;
+  padding: 0;
+  border-radius: 8px;
+}
+.color-picker-input::-webkit-color-swatch-wrapper {
+  padding: 0;
+}
+.color-picker-input::-webkit-color-swatch {
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+}
+.color-picker-input::-moz-color-swatch {
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+}
+
+/* QR Canvas Container Checkerboard / Clean Grid */
+.qr-preview-canvas-wrapper {
+  background-image: 
+    linear-gradient(45deg, #f8fafc 25%, transparent 25%), 
+    linear-gradient(-45deg, #f8fafc 25%, transparent 25%), 
+    linear-gradient(45deg, transparent 75%, #f8fafc 75%), 
+    linear-gradient(-45deg, transparent 75%, #f8fafc 75%);
+  background-size: 16px 16px;
+  background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+}
+
+/* Toast Notification Animation */
+.toast-enter {
+  animation: toastIn 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+.toast-leave {
+  animation: toastOut 0.25s cubic-bezier(0.7, 0, 0.84, 0) forwards;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toastOut {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(16px) scale(0.96);
+  }
+}
+
+/* Subtle glow effect */
+.glow-primary {
+  box-shadow: 0 0 25px -5px rgba(79, 70, 229, 0.25);
+}
+
+/* Accordion transition helper */
+.accordion-content {
+  transition: max-height 0.3s ease-out, opacity 0.25s ease-out;
+}
+
+/* Interactive tab indicator */
+.tab-active {
+  background-color: #4f46e5;
+  color: #ffffff !important;
+  box-shadow: 0 4px 6px -1px rgba(79, 70, 229, 0.2), 0 2px 4px -2px rgba(79, 70, 229, 0.2);
+}
+
+/* Print Optimization */
+@media print {
+  body {
+    background: white;
+  }
+  header, footer, #input-panel, #faq, #comparison, #how-it-works, .no-print {
+    display: none !important;
+  }
+  #preview-container {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 auto;
+    page-break-inside: avoid;
+  }
+}

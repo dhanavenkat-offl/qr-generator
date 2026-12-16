@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" fill="none" class="h-9 w-auto">
+  <defs>
+    <linearGradient id="dv-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+    <linearGradient id="dv-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <linearGradient id="dv-icon-glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Icon Squircle -->
+  <rect x="6" y="6" width="48" height="48" rx="12" fill="url(#dv-grad)" stroke="#27272a" stroke-width="1.5" />
+  
+  <!-- Geometric DV Monogram with Studio Aperture & QR Matrix Node -->
+  <!-- 'D' shape -->
+  <path d="M18 19C18 17.8954 18.8954 17 20 17H26C29.866 17 33 20.134 33 24C33 27.866 29.866 31 26 31H20C18.8954 31 18 30.1046 18 29V19Z" stroke="#f4f4f5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 'V' shape overlapping with gradient accent -->
+  <path d="M28 27L33.5 39C33.9 39.9 35.1 40.3 36 39.8C36.3 39.6 36.6 39.3 36.7 39L43 25" stroke="url(#dv-accent)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- QR Studio Focal Node (Top right matrix dot) -->
+  <rect x="36" y="16" width="6" height="6" rx="1.5" fill="#6366f1" />
+  <!-- Center lens dot -->
+  <circle cx="25" cy="24" r="1.5" fill="#a1a1aa" />
+
+  <!-- Typography: DV STUDIOS -->
+  <text x="66" y="32" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" fill="#09090b" letter-spacing="-0.03em">DV STUDIOS</text>
+  <text x="67" y="45" font-family="Inter, system-ui, -apple-system, sans-serif" font-size="9" font-weight="600" fill="#71717a" letter-spacing="0.18em">DIGITAL LABS</text>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://static-qr-generator-one.vercel.app/sitemap.xml

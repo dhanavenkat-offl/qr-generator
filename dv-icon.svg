@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" fill="none">
+  <defs>
+    <linearGradient id="dv-icon-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="100%" stop-color="#18181b" />
+    </linearGradient>
+    <linearGradient id="dv-icon-accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="50%" stop-color="#8b5cf6" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="54" height="54" rx="14" fill="url(#dv-icon-bg)" stroke="#27272a" stroke-width="2" />
+  <path d="M16 19C16 17.8954 16.8954 17 18 17H25C29.4183 17 33 20.5817 33 25C33 29.4183 29.4183 33 25 33H18C16.8954 33 16 32.1046 16 31V19Z" stroke="#f4f4f5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M28 28L34 42C34.4 42.9 35.6 43.3 36.5 42.8C36.8 42.6 37.1 42.3 37.2 42L45 25" stroke="url(#dv-icon-accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="37" y="16" width="7" height="7" rx="2" fill="#6366f1" />
+  <circle cx="24" cy="25" r="2" fill="#a1a1aa" />
+</svg>
